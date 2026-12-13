@@ -114,6 +114,13 @@ Organism records, procedure associations, literature entries and reference acces
 
 Check the original database record and publication before reusing any accession, association or interpretation. External database availability and record contents can change.
 
+## Cite this software
+
+MICRION is archived on Zenodo.
+
+- **All versions (Concept DOI):** [10.5281/zenodo.25165071](https://doi.org/10.5281/zenodo.25165071)
+- **Version 0.2.0:** [10.5281/zenodo.25165072](https://doi.org/10.5281/zenodo.25165072)
+
 ## Repository structure
 
 ```text
